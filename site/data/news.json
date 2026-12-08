@@ -1,5 +1,128 @@
 [
  {
+  "id": "4d1623d074",
+  "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2026-12-08T22:09:10+00:00",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2026-12-08",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg?w=2048",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 7.0,
+  "added": "2026-12-08T23:45:25.559542+00:00",
+  "sample": false
+ },
+ {
+  "id": "370416f07c",
+  "title": "December 2026 Satellite Puzzler",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2026-12-08T22:08:54+00:00",
+  "publisher": "NASA",
+  "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2026-12-08",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439&#038;h=1500&#038;fit=clip",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 3.0,
+  "added": "2026-12-08T23:45:25.559542+00:00",
+  "sample": false
+ },
+ {
+  "id": "b3544c88f6",
+  "title": "NASA Selects First Vendors for Space Weather Constellation",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2026-12-08T21:00:31+00:00",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission op",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2026-12-08",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 10.0,
+  "added": "2026-12-08T23:45:25.559542+00:00",
+  "sample": false
+ },
+ {
+  "id": "c4d12c020c",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "category": "artificial-intelligence",
+  "category_label": "Artificial Intelligence",
+  "published": "2026-12-08T19:57:30+00:00",
+  "publisher": "web.eecs.umich.edu",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by web.eecs.umich.edu. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: web.eecs.umich.edu",
+   "Published: 2026-12-08",
+   "Topic: Artificial Intelligence",
+   "Found via Hacker News (community score 132)"
+  ],
+  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics",
+   "machine-learning-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Confinamento_de_data_center-es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: CWB Metal, CC BY 4.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 4.32,
+  "added": "2026-12-08T23:45:25.559542+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:Confinamento_de_data_center-es.png"
+ },
+ {
   "id": "9e5253bccf",
   "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
   "category": "space",
@@ -58,6 +181,38 @@
   "relevance": 3.0,
   "added": "2026-12-08T18:58:00.883670+00:00",
   "sample": false
+ },
+ {
+  "id": "0d5f0719e6",
+  "title": "Copilot Fusion",
+  "category": "energy",
+  "category_label": "Energy",
+  "published": "2026-12-08T17:50:55+00:00",
+  "publisher": "blog.github.com",
+  "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by blog.github.com. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: blog.github.com",
+   "Published: 2026-12-08",
+   "Topic: Energy",
+   "Found via Hacker News (community score 138)"
+  ],
+  "context": "Energy technology is about producing, storing and using power more cleanly or cheaply.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "data-analysis"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Collapsed_wind_turbine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Simiprof, CC0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Energy'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 4.38,
+  "added": "2026-12-08T23:45:25.559542+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:Collapsed_wind_turbine.jpg"
  },
  {
   "id": "6da5f385db",
@@ -1693,6 +1848,38 @@
   "added": "2026-12-06T11:57:23.555219+00:00",
   "sample": false,
   "image_page": "https://commons.wikimedia.org/wiki/File:HHKB_Pro_JP_-_keyboard_layout_editor_-_dvorak.png"
+ },
+ {
+  "id": "ee1fd140c6",
+  "title": "Vagueposting is fueling encryption panic",
+  "category": "cybersecurity",
+  "category_label": "Cybersecurity",
+  "published": "2026-12-05T18:11:54+00:00",
+  "publisher": "wired.com",
+  "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by wired.com. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: wired.com",
+   "Published: 2026-12-05",
+   "Topic: Cybersecurity",
+   "Found via Hacker News (community score 82)"
+  ],
+  "context": "Cybersecurity is about protecting systems and data from misuse.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "cybersecurity-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/HHKB_Pro_2_-_keyboard_layout_editor_-_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Deskthority user 'Tuxsavvy', Public domain, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Cybersecurity'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 2.82,
+  "added": "2026-12-08T23:45:25.559542+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:HHKB_Pro_2_-_keyboard_layout_editor_-_final.png"
  },
  {
   "id": "e60e38ec0b",
@@ -3607,195 +3794,5 @@
   "added": "2026-12-03T08:05:30.062855+00:00",
   "sample": false,
   "image_page": "https://commons.wikimedia.org/wiki/File:Daytime_Dynamo_Rocket_Launch_(9218456144).jpg"
- },
- {
-  "id": "358f590de1",
-  "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-02T17:04:56+00:00",
-  "publisher": "NASA",
-  "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-  "source_id": "nasa",
-  "via": null,
-  "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial ",
-  "key_facts": [
-   "Publisher: NASA",
-   "Published: 2026-12-02",
-   "Topic: Space"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Daytime_Dynamo_Rocket_Launch_%289218456144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: NASA Goddard Space Flight Center from Greenbelt, MD, USA, Public domain, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 7.0,
-  "added": "2026-12-03T02:21:44.336844+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Daytime_Dynamo_Rocket_Launch_(9218456144).jpg"
- },
- {
-  "id": "78563b746a",
-  "title": "SubQSavant: 4M Context Window LLM",
-  "category": "artificial-intelligence",
-  "category_label": "Artificial Intelligence",
-  "published": "2026-12-02T16:21:27+00:00",
-  "publisher": "subq.ai",
-  "url": "https://subq.ai/",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by subq.ai. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: subq.ai",
-   "Published: 2026-12-02",
-   "Topic: Artificial Intelligence",
-   "Found via Hacker News (community score 51)"
-  ],
-  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics",
-   "machine-learning-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/TORNAI-SpectrumOfMedicalImaging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Martin Tornai, CC BY 4.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 3.51,
-  "added": "2026-12-03T02:21:44.336844+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:TORNAI-SpectrumOfMedicalImaging.jpg"
- },
- {
-  "id": "9dddeb89e4",
-  "title": "Finding faster quantum algorithms with agents and formal verification",
-  "category": "quantum-computing",
-  "category_label": "Quantum Computing",
-  "published": "2026-12-02T16:20:23+00:00",
-  "publisher": "deepmind.google",
-  "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by deepmind.google. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: deepmind.google",
-   "Published: 2026-12-02",
-   "Topic: Quantum Computing",
-   "Found via Hacker News (community score 105)"
-  ],
-  "context": "Quantum computers use quantum physics to solve certain problems differently from normal computers.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Helium_dilution_refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Unknown author, CC BY-SA 2.5, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Quantum Computing'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 4.05,
-  "added": "2026-12-03T02:21:44.336844+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Helium_dilution_refrigerator.jpg"
- },
- {
-  "id": "5729b9b41e",
-  "title": "NSA advises immediate transition to post-quantum cryptography",
-  "category": "cybersecurity",
-  "category_label": "Cybersecurity",
-  "published": "2026-12-02T15:52:27+00:00",
-  "publisher": "nsa.gov",
-  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by nsa.gov. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: nsa.gov",
-   "Published: 2026-12-02",
-   "Topic: Cybersecurity",
-   "Found via Hacker News (community score 1650)"
-  ],
-  "context": "Cybersecurity is about protecting systems and data from misuse.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "cybersecurity-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/HHKB_Pro_JP_-_keyboard_layout_editor_-_keycodes_-_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Deskthority user 'Tuxsavvy', Public domain, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Cybersecurity'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 9,
-  "added": "2026-12-03T02:21:44.336844+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:HHKB_Pro_JP_-_keyboard_layout_editor_-_keycodes_-_final.png"
- },
- {
-  "id": "9480138cb8",
-  "title": "Nvidia partners with SpaceX to launch datacenters into space",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-02T15:41:51+00:00",
-  "publisher": "nextplatform.com",
-  "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by nextplatform.com. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: nextplatform.com",
-   "Published: 2026-12-02",
-   "Topic: Space",
-   "Found via Hacker News (community score 324)"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Daytime_Dynamo_Rocket_Launch_%289218456144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: NASA Goddard Space Flight Center from Greenbelt, MD, USA, Public domain, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 5.24,
-  "added": "2026-12-03T02:21:44.336844+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Daytime_Dynamo_Rocket_Launch_(9218456144).jpg"
- },
- {
-  "id": "6f286926d7",
-  "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
-  "category": "semiconductors",
-  "category_label": "Semiconductors",
-  "published": "2026-12-02T15:01:22+00:00",
-  "publisher": "nand2mario.github.io",
-  "url": "https://nand2mario.github.io/posts/2026/z86/",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by nand2mario.github.io. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: nand2mario.github.io",
-   "Published: 2026-12-02",
-   "Topic: Semiconductors",
-   "Found via Hacker News (community score 65)"
-  ],
-  "context": "Semiconductors are the chips inside almost every modern device.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Flexible_Printed_Circuit_Board_Glued_To_Support.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Richard Wheeler User:Zephyris, CC BY-SA 3.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Semiconductors'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 2.65,
-  "added": "2026-12-05T15:53:27.896847+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Flexible_Printed_Circuit_Board_Glued_To_Support.jpg"
  }
 ]
