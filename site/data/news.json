@@ -1,5 +1,35 @@
 [
  {
+  "id": "258eb225db",
+  "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+  "category": "semiconductors",
+  "category_label": "Semiconductors",
+  "published": "2026-12-12T21:13:04+00:00",
+  "publisher": "tunbury.org",
+  "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by tunbury.org. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: tunbury.org",
+   "Published: 2026-12-12",
+   "Topic: Semiconductors",
+   "Found via Hacker News (community score 106)"
+  ],
+  "context": "Semiconductors are the chips inside almost every modern device.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Flexible_Printed_Circuit_Board_Glued_To_Support.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Richard Wheeler User:Zephyris, CC BY-SA 3.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Semiconductors'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 3.06,
+  "added": "2026-12-13T04:52:47.732302+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:Flexible_Printed_Circuit_Board_Glued_To_Support.jpg"
+ },
+ {
   "id": "5da5767a60",
   "title": "Historical Wind Tunnel Gallery",
   "category": "space",
@@ -3419,6 +3449,38 @@
   "image_page": "https://commons.wikimedia.org/wiki/File:Lithium_battery_-_Loom_Solar.jpg"
  },
  {
+  "id": "c91e1e1188",
+  "title": "Building a 3″ 1S Toothpick FPV Drone",
+  "category": "robotics",
+  "category_label": "Robotics",
+  "published": "2026-12-07T15:44:50+00:00",
+  "publisher": "jakobmaier.at",
+  "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by jakobmaier.at. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: jakobmaier.at",
+   "Published: 2026-12-07",
+   "Topic: Robotics",
+   "Found via Hacker News (community score 65)"
+  ],
+  "context": "Robotics combines machines, sensors and software so machines can do physical tasks.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Yoram_Koren_and_robotic_arm.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Israeli Institute of Technology, CC BY-SA 3.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Robotics'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 2.65,
+  "added": "2026-12-13T04:52:47.732302+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:Yoram_Koren_and_robotic_arm.png"
+ },
+ {
   "id": "311f5d02a2",
   "title": "NASA Heliophysics Prize",
   "category": "space",
@@ -3703,70 +3765,5 @@
   "added": "2026-12-08T02:32:29.024417+00:00",
   "sample": false,
   "image_page": "https://commons.wikimedia.org/wiki/File:Supercomputer_Quinde_I.jpg"
- },
- {
-  "id": "9128921766",
-  "title": "O-JARA: O-RAN-centric Joint Admission Control and Resource Allocation for Service-level Guarantee",
-  "category": "artificial-intelligence",
-  "category_label": "Artificial Intelligence",
-  "published": "2026-12-07T00:00:00-05:00",
-  "publisher": "arXiv",
-  "url": "https://arxiv.org/abs/2612.07056",
-  "source_id": "arxiv",
-  "via": null,
-  "summary": "The emerging 6G network is expected to support strict per-user Quality-of-Service guarantee according to the service-level agreement (SLA). For this, it seems promising to exploit the AI-native O-RAN architecture, due to its ability to jointly allocate radio and computational resources to User Equipments (UE).",
-  "key_facts": [
-   "Publisher: arXiv",
-   "Published: 2026-12-07",
-   "Topic: Artificial Intelligence",
-   "Type: research preprint (not yet peer reviewed unless stated by the authors)"
-  ],
-  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics",
-   "machine-learning-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Transforming_Gas_into_Fuels_with_Better_Alloys_-_42556530160.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: OLCF, CC BY 2.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "research",
-  "relevance": 7.0,
-  "added": "2026-12-08T02:32:29.024417+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Transforming_Gas_into_Fuels_with_Better_Alloys_-_42556530160.png"
- },
- {
-  "id": "e43d7f8dea",
-  "title": "CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation",
-  "category": "robotics",
-  "category_label": "Robotics",
-  "published": "2026-12-07T00:00:00-05:00",
-  "publisher": "arXiv",
-  "url": "https://arxiv.org/abs/2612.06923",
-  "source_id": "arxiv",
-  "via": null,
-  "summary": "Agile whole-body loco-manipulation requires a humanoid robot to use egocentric perception to time contact with objects while maintaining balance. Existing approaches often learn complete pixel-to-action policies through computationally expensive visual reinforcement learning or policy distillation, or compress visual f",
-  "key_facts": [
-   "Publisher: arXiv",
-   "Published: 2026-12-07",
-   "Topic: Robotics",
-   "Type: research preprint (not yet peer reviewed unless stated by the authors)"
-  ],
-  "context": "Robotics combines machines, sensors and software so machines can do physical tasks.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Drone_Flying_Eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Flying Eye, CC BY-SA 3.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Robotics'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "research",
-  "relevance": 8.0,
-  "added": "2026-12-07T20:07:04.370253+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Drone_Flying_Eye.jpg"
  }
 ]
