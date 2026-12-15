@@ -1,5 +1,225 @@
 [
  {
+  "id": "5a2b14dc2a",
+  "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2026-12-15T18:21:41+00:00",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2026-12-15",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 5.0,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false
+ },
+ {
+  "id": "7d17032869",
+  "title": "Great Egret at NASA Kennedy",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2026-12-15T16:32:13+00:00",
+  "publisher": "NASA",
+  "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge.",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2026-12-15",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 5.0,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false
+ },
+ {
+  "id": "f5e94a339d",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "category": "cybersecurity",
+  "category_label": "Cybersecurity",
+  "published": "2026-12-15T16:03:32+00:00",
+  "publisher": "github.com",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by github.com. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: github.com",
+   "Published: 2026-12-15",
+   "Topic: Cybersecurity",
+   "Found via Hacker News (community score 1561)"
+  ],
+  "context": "Cybersecurity is about protecting systems and data from misuse.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "cybersecurity-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/HHKB_Pro_JP_-_keyboard_layout_editor_-_final.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Deskthority user 'Tuxsavvy', Public domain, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Cybersecurity'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 7,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:HHKB_Pro_JP_-_keyboard_layout_editor_-_final.png"
+ },
+ {
+  "id": "714dc2c9fa",
+  "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "category": "artificial-intelligence",
+  "category_label": "Artificial Intelligence",
+  "published": "2026-12-15T15:44:26+00:00",
+  "publisher": "arxiv.org",
+  "url": "https://arxiv.org/abs/2612.19018",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by arxiv.org. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: arxiv.org",
+   "Published: 2026-12-15",
+   "Topic: Artificial Intelligence",
+   "Found via Hacker News (community score 50)"
+  ],
+  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics",
+   "machine-learning-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/A_Novel_Method_for_Comparing_Plant_Genes_-_40540163131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: OLCF, CC BY 2.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 3.5,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:A_Novel_Method_for_Comparing_Plant_Genes_-_40540163131.jpg"
+ },
+ {
+  "id": "ee80c8b267",
+  "title": "Go Contributions in the LLM Era",
+  "category": "artificial-intelligence",
+  "category_label": "Artificial Intelligence",
+  "published": "2026-12-15T14:53:47+00:00",
+  "publisher": "go.dev",
+  "url": "https://go.dev/blog/llm-era",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by go.dev. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: go.dev",
+   "Published: 2026-12-15",
+   "Topic: Artificial Intelligence",
+   "Found via Hacker News (community score 273)"
+  ],
+  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics",
+   "machine-learning-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/A_Novel_Method_for_Comparing_Plant_Genes_-_40540163131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: OLCF, CC BY 2.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 5.73,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:A_Novel_Method_for_Comparing_Plant_Genes_-_40540163131.jpg"
+ },
+ {
+  "id": "5afab52ddb",
+  "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2026-12-15T14:49:30+00:00",
+  "publisher": "NASA",
+  "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fil",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2026-12-15",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&#038;h=150&#038;fit=clip",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 3.0,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false
+ },
+ {
+  "id": "225e343e48",
+  "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+  "category": "energy",
+  "category_label": "Energy",
+  "published": "2026-12-15T11:12:29+00:00",
+  "publisher": "jeffgeerling.com",
+  "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by jeffgeerling.com. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: jeffgeerling.com",
+   "Published: 2026-12-15",
+   "Topic: Energy",
+   "Found via Hacker News (community score 93)"
+  ],
+  "context": "Energy technology is about producing, storing and using power more cleanly or cheaply.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "data-analysis"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Solar_Panels_05_%28RaBoe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Ra Boe, CC BY-SA 3.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Energy'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 3.93,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:Solar_Panels_05_(RaBoe).jpg"
+ },
+ {
   "id": "390fd8b018",
   "title": "NASA Invites Media to Boeing’s Starliner Launch",
   "category": "space",
@@ -667,6 +887,38 @@
   "added": "2026-12-13T04:52:47.732302+00:00",
   "sample": false,
   "image_page": "https://commons.wikimedia.org/wiki/File:Flexible_Printed_Circuit_Board_Glued_To_Support.jpg"
+ },
+ {
+  "id": "ecba920a27",
+  "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+  "category": "quantum-computing",
+  "category_label": "Quantum Computing",
+  "published": "2026-12-12T16:13:28+00:00",
+  "publisher": "admin.ch",
+  "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by admin.ch. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: admin.ch",
+   "Published: 2026-12-12",
+   "Topic: Quantum Computing",
+   "Found via Hacker News (community score 69)"
+  ],
+  "context": "Quantum computers use quantum physics to solve certain problems differently from normal computers.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/IR_Optical_Parametric_Oscillator.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Kkmurray, CC BY 3.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Quantum Computing'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 3.69,
+  "added": "2026-12-15T23:10:24.863281+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:IR_Optical_Parametric_Oscillator.JPG"
  },
  {
   "id": "5da5767a60",
@@ -3536,253 +3788,5 @@
   "relevance": 5.0,
   "added": "2026-12-08T18:58:00.883670+00:00",
   "sample": false
- },
- {
-  "id": "aa23acf359",
-  "title": "Perseverance Captures a Record-Breaking Drive",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-08T17:47:41+00:00",
-  "publisher": "NASA",
-  "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-  "source_id": "nasa",
-  "via": null,
-  "summary": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct.",
-  "key_facts": [
-   "Publisher: NASA",
-   "Published: 2026-12-08",
-   "Topic: Space"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1536&#038;h=901&#038;fit=clip",
-  "image_credit": "Image: NASA",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 5.0,
-  "added": "2026-12-08T18:58:00.883670+00:00",
-  "sample": false
- },
- {
-  "id": "9652222ce8",
-  "title": "Curiosity’s Close-Up of the ‘Nazca’ Drill Hole",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-08T17:46:49+00:00",
-  "publisher": "NASA",
-  "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
-  "source_id": "nasa",
-  "via": null,
-  "summary": "Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov.",
-  "key_facts": [
-   "Publisher: NASA",
-   "Published: 2026-12-08",
-   "Topic: Space"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26809/PIA26809.jpg?w=1536&#038;h=1195&#038;fit=clip",
-  "image_credit": "Image: NASA",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 5.0,
-  "added": "2026-12-08T18:58:00.883670+00:00",
-  "sample": false
- },
- {
-  "id": "6ca90901a4",
-  "title": "Curiosity’s Close-up of Crystal Forms on ‘Nazca’",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-08T17:46:07+00:00",
-  "publisher": "NASA",
-  "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
-  "source_id": "nasa",
-  "via": null,
-  "summary": "Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission.",
-  "key_facts": [
-   "Publisher: NASA",
-   "Published: 2026-12-08",
-   "Topic: Space"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26808/PIA26808.jpg?w=1536&#038;h=1536&#038;fit=clip",
-  "image_credit": "Image: NASA",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 5.0,
-  "added": "2026-12-08T18:58:00.883670+00:00",
-  "sample": false
- },
- {
-  "id": "8dd3b13003",
-  "title": "Curiosity’s Panorama of ‘Mishe Mokwa’ Butte",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-08T17:45:19+00:00",
-  "publisher": "NASA",
-  "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
-  "source_id": "nasa",
-  "via": null,
-  "summary": "Description NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall.",
-  "key_facts": [
-   "Publisher: NASA",
-   "Published: 2026-12-08",
-   "Topic: Space"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26807/PIA26807.png?w=1536&#038;h=1536&#038;fit=clip",
-  "image_credit": "Image: NASA",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 5.0,
-  "added": "2026-12-08T18:58:00.883670+00:00",
-  "sample": false
- },
- {
-  "id": "650077d097",
-  "title": "Plasma physics progress towards fusion energy",
-  "category": "energy",
-  "category_label": "Energy",
-  "published": "2026-12-08T16:04:57+00:00",
-  "publisher": "fusionenergybase.com",
-  "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by fusionenergybase.com. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: fusionenergybase.com",
-   "Published: 2026-12-08",
-   "Topic: Energy",
-   "Found via Hacker News (community score 58)"
-  ],
-  "context": "Energy technology is about producing, storing and using power more cleanly or cheaply.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "data-analysis"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Solar_Panels_02_%28RaBoe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Ra Boe, CC BY-SA 3.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Energy'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 3.58,
-  "added": "2026-12-08T18:58:00.883670+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Solar_Panels_02_(RaBoe).jpg"
- },
- {
-  "id": "719fb748b2",
-  "title": "Local LLM Development is here?",
-  "category": "artificial-intelligence",
-  "category_label": "Artificial Intelligence",
-  "published": "2026-12-08T11:43:29+00:00",
-  "publisher": "blog.klabbet.com",
-  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by blog.klabbet.com. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: blog.klabbet.com",
-   "Published: 2026-12-08",
-   "Topic: Artificial Intelligence",
-   "Found via Hacker News (community score 79)"
-  ],
-  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics",
-   "machine-learning-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Confinamento_de_data_center-es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: CWB Metal, CC BY 4.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 3.79,
-  "added": "2026-12-08T14:29:15.325566+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Confinamento_de_data_center-es.png"
- },
- {
-  "id": "fb5b129856",
-  "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-  "category": "space",
-  "category_label": "Space",
-  "published": "2026-12-08T08:16:43+00:00",
-  "publisher": "NASA",
-  "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-  "source_id": "nasa",
-  "via": null,
-  "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
-  "key_facts": [
-   "Publisher: NASA",
-   "Published: 2026-12-08",
-   "Topic: Space"
-  ],
-  "context": "Space technology covers rockets, satellites and science missions.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&#038;h=796&#038;fit=clip",
-  "image_credit": "Image: NASA",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 4.0,
-  "added": "2026-12-08T14:29:15.325566+00:00",
-  "sample": false
- },
- {
-  "id": "ea46cd4717",
-  "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-  "category": "artificial-intelligence",
-  "category_label": "Artificial Intelligence",
-  "published": "2026-12-08T07:54:20+00:00",
-  "publisher": "carol-lyh.github.io",
-  "url": "https://carol-lyh.github.io/Jeveration/",
-  "source_id": "hn",
-  "via": "Hacker News",
-  "summary": "This story was published by carol-lyh.github.io. Open the original source for the full details.",
-  "key_facts": [
-   "Publisher: carol-lyh.github.io",
-   "Published: 2026-12-08",
-   "Topic: Artificial Intelligence",
-   "Found via Hacker News (community score 106)"
-  ],
-  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics",
-   "machine-learning-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/A_Novel_Method_for_Comparing_Plant_Genes_-_40540163131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: OLCF, CC BY 2.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "news",
-  "relevance": 4.06,
-  "added": "2026-12-08T14:29:15.325566+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:A_Novel_Method_for_Comparing_Plant_Genes_-_40540163131.jpg"
  }
 ]
