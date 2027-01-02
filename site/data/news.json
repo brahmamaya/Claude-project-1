@@ -1,5 +1,67 @@
 [
  {
+  "id": "f2a2d7621d",
+  "title": "APOD: 2027 January 2 – Galaxies in Space",
+  "category": "space",
+  "category_label": "Space",
+  "published": "2027-01-02T05:05:00+00:00",
+  "publisher": "NASA",
+  "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+  "source_id": "nasa",
+  "via": null,
+  "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional as",
+  "key_facts": [
+   "Publisher: NASA",
+   "Published: 2027-01-02",
+   "Topic: Space"
+  ],
+  "context": "Space technology covers rockets, satellites and science missions.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "python-basics"
+  ],
+  "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&#038;h=2731&#038;fit=clip",
+  "image_credit": "Image: NASA",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Space'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 2.0,
+  "added": "2027-01-02T10:26:09.042850+00:00",
+  "sample": false
+ },
+ {
+  "id": "b18fd62b67",
+  "title": "Is there anything left in the dream of cold fusion?",
+  "category": "energy",
+  "category_label": "Energy",
+  "published": "2027-01-01T22:25:11+00:00",
+  "publisher": "quantamagazine.org",
+  "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by quantamagazine.org. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: quantamagazine.org",
+   "Published: 2027-01-01",
+   "Topic: Energy",
+   "Found via Hacker News (community score 104)"
+  ],
+  "context": "Energy technology is about producing, storing and using power more cleanly or cheaply.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "data-analysis"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Solar_Panels_01_%28RaBoe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Illustrative photo: Ra Boe, CC BY-SA 3.0, via Wikimedia Commons",
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Energy'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 4.04,
+  "added": "2027-01-02T10:26:09.042850+00:00",
+  "sample": false,
+  "image_page": "https://commons.wikimedia.org/wiki/File:Solar_Panels_01_(RaBoe).jpg"
+ },
+ {
   "id": "03eac1903b",
   "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
   "category": "artificial-intelligence",
@@ -1500,6 +1562,37 @@
   "kind": "news",
   "relevance": 3.0,
   "added": "2026-12-30T19:52:54.064692+00:00",
+  "sample": false
+ },
+ {
+  "id": "d9a24dc744",
+  "title": "3D printing: How we print our own server parts",
+  "category": "advanced-manufacturing",
+  "category_label": "Advanced Manufacturing",
+  "published": "2026-12-30T18:55:50+00:00",
+  "publisher": "hetzner.com",
+  "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+  "source_id": "hn",
+  "via": "Hacker News",
+  "summary": "This story was published by hetzner.com. Open the original source for the full details.",
+  "key_facts": [
+   "Publisher: hetzner.com",
+   "Published: 2026-12-30",
+   "Topic: Advanced Manufacturing",
+   "Found via Hacker News (community score 129)"
+  ],
+  "context": "Advanced manufacturing uses automation and new methods to make things better or faster.",
+  "context_label": "Background (editorial, not from the source)",
+  "why_matters": null,
+  "skills": [
+   "data-analysis"
+  ],
+  "image": null,
+  "image_credit": null,
+  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Advanced Manufacturing'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
+  "kind": "news",
+  "relevance": 4.29,
+  "added": "2027-01-02T10:26:09.042850+00:00",
   "sample": false
  },
  {
@@ -3744,103 +3837,5 @@
   "added": "2026-12-24T19:13:24.801004+00:00",
   "sample": false,
   "image_page": "https://commons.wikimedia.org/wiki/File:AI_Humans_and_Robots.jpg"
- },
- {
-  "id": "119f16fea5",
-  "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
-  "category": "artificial-intelligence",
-  "category_label": "Artificial Intelligence",
-  "published": "2026-12-24T00:00:00-05:00",
-  "publisher": "arXiv",
-  "url": "https://arxiv.org/abs/2612.38128",
-  "source_id": "arxiv",
-  "via": null,
-  "summary": "Large language model (LLM) agents decide which of a user's private attributes flow to which tool and for what purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata, the user cannot verify that the disclosure was necessary, and a direct check would expo",
-  "key_facts": [
-   "Publisher: arXiv",
-   "Published: 2026-12-24",
-   "Topic: Artificial Intelligence",
-   "Type: research preprint (not yet peer reviewed unless stated by the authors)"
-  ],
-  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics",
-   "machine-learning-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/AI_Humans_and_Robots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Bovee and Thill, CC BY 2.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "research",
-  "relevance": 7.0,
-  "added": "2026-12-24T19:13:24.801004+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:AI_Humans_and_Robots.jpg"
- },
- {
-  "id": "e81779c138",
-  "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
-  "category": "artificial-intelligence",
-  "category_label": "Artificial Intelligence",
-  "published": "2026-12-24T00:00:00-05:00",
-  "publisher": "arXiv",
-  "url": "https://arxiv.org/abs/2612.38377",
-  "source_id": "arxiv",
-  "via": null,
-  "summary": "Large Language Model (LLM) agents are increasingly deployed in long-horizon tasks, yet static parametric knowledge limits their adaptability. Distilling reusable skills from execution traces is promising, but existing methods rely on local heuristics that poorly reflect downstream utility and decouple trace retention f",
-  "key_facts": [
-   "Publisher: arXiv",
-   "Published: 2026-12-24",
-   "Topic: Artificial Intelligence",
-   "Type: research preprint (not yet peer reviewed unless stated by the authors)"
-  ],
-  "context": "AI is software that learns patterns from data. Research here can change how many jobs and tools work.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics",
-   "machine-learning-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/AI_Humans_and_Robots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Bovee and Thill, CC BY 2.0, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Artificial Intelligence'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "research",
-  "relevance": 7.0,
-  "added": "2026-12-24T19:13:24.801004+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:AI_Humans_and_Robots.jpg"
- },
- {
-  "id": "102dd437e4",
-  "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors",
-  "category": "quantum-computing",
-  "category_label": "Quantum Computing",
-  "published": "2026-12-24T00:00:00-05:00",
-  "publisher": "arXiv",
-  "url": "https://arxiv.org/abs/2612.37973",
-  "source_id": "arxiv",
-  "via": null,
-  "summary": "Hybrid quantum processors pair discrete qubits with oscillator modes for protocols such as the bosonic quantum Fourier transform, bosonic error correction, and quantum transduction. Transfer-based implementations require encoding an unknown multi-qubit state into these modes.",
-  "key_facts": [
-   "Publisher: arXiv",
-   "Published: 2026-12-24",
-   "Topic: Quantum Computing",
-   "Type: research preprint (not yet peer reviewed unless stated by the authors)"
-  ],
-  "context": "Quantum computers use quantum physics to solve certain problems differently from normal computers.",
-  "context_label": "Background (editorial, not from the source)",
-  "why_matters": null,
-  "skills": [
-   "python-basics"
-  ],
-  "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Helium_dilution_refrigerator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "image_credit": "Illustrative photo: Unknown author, CC BY-SA 2.5, via Wikimedia Commons",
-  "diagram": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180' role='img' aria-label='Quantum Computing'><rect width='320' height='180' fill='#0b0b0b'/><circle cx='160' cy='90' r='50' fill='none' stroke='#fff' stroke-width='1.5'/><ellipse cx='160' cy='90' rx='78' ry='24' fill='none' stroke='#888' transform='rotate(-20 160 90)'/><circle cx='222' cy='72' r='5' fill='#fff'/></svg>",
-  "kind": "research",
-  "relevance": 8.0,
-  "added": "2026-12-24T14:16:35.015383+00:00",
-  "sample": false,
-  "image_page": "https://commons.wikimedia.org/wiki/File:Helium_dilution_refrigerator.jpg"
  }
 ]
